@@ -1,0 +1,3 @@
+C:/Users/cryst/Desktop/DEVONS/TealOS/build/CMakeFiles/TealOS.dir
+C:/Users/cryst/Desktop/DEVONS/TealOS/build/CMakeFiles/edit_cache.dir
+C:/Users/cryst/Desktop/DEVONS/TealOS/build/CMakeFiles/rebuild_cache.dir
